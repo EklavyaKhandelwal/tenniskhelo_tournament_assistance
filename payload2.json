@@ -1,0 +1,9 @@
+{
+  "session_id": "test1",
+  "players": 32,
+  "courts": 3,
+  "daily_hours": 8.0,
+  "avg_match_duration": 90,
+  "planned_days": 2,
+  "buffer_time": 15
+}
